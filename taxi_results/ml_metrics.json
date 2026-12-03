@@ -1,0 +1,23 @@
+{
+  "scope": "January 2025, chronological holdout January 25-31",
+  "training_dates_after_lag_warmup": "January 8-24, 2025",
+  "test_dates": "January 25-31, 2025",
+  "forecast_date": "2025-02-01",
+  "spark_master": "local[2]",
+  "shuffle_partitions": 8,
+  "citywide_hourly_regression": {
+    "random_forest_mae": 623.3144275428724,
+    "random_forest_rmse": 1054.0520420638218,
+    "previous_week_baseline_mae": 628.547619047619,
+    "previous_week_baseline_rmse": 982.8232777249913,
+    "test_hours": 168
+  },
+  "zone_hour_high_demand_classification": {
+    "high_demand_threshold_trips_per_zone_hour": 117.0,
+    "random_forest_f1": 0.9840311108752974,
+    "random_forest_area_under_roc": 0.9958140924484145,
+    "test_zone_hours": 44520,
+    "previous_week_baseline_f1": 0.9870581227788228
+  },
+  "caveat": "One month is a proof-of-concept training period. Results are not a validated long-term operational forecast."
+}

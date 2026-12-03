@@ -1,0 +1,16 @@
+
+work/spark-runtime/
+
+work/pydeps/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+taxi_results/.spark_tmp/
+taxi_results/.spark_tmp_ml/
+work/pydeps/
+work/java17/
+work/spark-runtime/
+work/data/raw/yellow_tripdata_2025-01.parquet
+~$*
+
+taxi_results/charts/.ipynb_checkpoints/
+work/data/raw/.ipynb_checkpoints/

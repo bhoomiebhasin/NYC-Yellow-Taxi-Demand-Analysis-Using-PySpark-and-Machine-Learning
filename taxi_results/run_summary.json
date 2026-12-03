@@ -1,0 +1,15 @@
+{
+  "input_rows": 3475226,
+  "null_pickup_time": 0,
+  "null_pickup_zone": 0,
+  "pickup_zone_out_of_range": 0,
+  "pickup_time_outside_month": 22,
+  "analysis_rows": 3475204,
+  "excluded_rows": 22,
+  "exact_duplicate_rows_removed": null,
+  "exact_duplicate_check_ran": false,
+  "input_file_bytes": 59158238,
+  "shuffle_partitions": 8,
+  "processing_seconds": 17.329,
+  "input_rows_per_second": 200538.5
+}
